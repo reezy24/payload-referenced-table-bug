@@ -84,4 +84,4 @@ if (adapter.rawRelations[tableName]?.['_numbers'] && withTabledFields.numbers) {
 
 Apply the same pattern for `_texts` and `_rels`.
 
-Alternative fix: highlight that the words `numbers`, `texts` and `rels` cannot be used as field names.
+Alternative fix: highlight in the documentation that the words `numbers`, `texts` and `rels` cannot be used as field names.
